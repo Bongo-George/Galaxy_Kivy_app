@@ -2,7 +2,7 @@ from kivy.config import Config
 
 Config.set('graphics', 'width', '900')
 Config.set('graphics', 'height', '400')
-
+#
 from kivy import platform
 from kivy.core.window import Window
 from kivy.app import App
